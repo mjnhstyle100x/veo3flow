@@ -669,10 +669,58 @@
     .float-tooltip { position: absolute; right: 100%; top: 50%; transform: translateY(-50%); margin-right: 14px; background: #0F172A; border: 1px solid rgba(0,104,255,0.4); padding: 8px 14px; border-radius: 8px; white-space: nowrap; font-size: 0.85rem; font-weight: 700; color: #FFFFFF; opacity: 0; pointer-events: none; transition: opacity 0.3s; }
     .float-btn:hover .float-tooltip { opacity: 1; }
 
+    /* Upgrade Banner to VIP 199K */
+    .upgrade-banner {
+      background: linear-gradient(135deg, rgba(245, 158, 11, 0.14), rgba(168, 85, 247, 0.14));
+      border: 1px solid rgba(245, 158, 11, 0.4);
+      border-radius: var(--radius-xl);
+      padding: 36px 28px;
+      margin: 44px 0;
+      text-align: center;
+    }
+    .upgrade-badge {
+      display: inline-block;
+      background: rgba(245, 158, 11, 0.18);
+      color: #FBBF24;
+      border: 1px solid rgba(245, 158, 11, 0.42);
+      padding: 5px 16px;
+      border-radius: 999px;
+      font-family: 'JetBrains Mono', monospace;
+      font-weight: 800;
+      font-size: 0.78rem;
+      margin-bottom: 14px;
+    }
+    .upgrade-banner h3 { font-size: 1.48rem; color: #FFFFFF; font-weight: 800; line-height: 1.35; margin-bottom: 10px; }
+    .upgrade-banner p { color: var(--text-muted); max-width: 660px; margin: 0 auto 20px; font-size: 0.96rem; line-height: 1.65; }
+    .upgrade-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin: 22px 0 28px; text-align: left; }
+    .upgrade-card {
+      background: rgba(15, 20, 35, 0.78);
+      border: 1px solid var(--border);
+      padding: 16px 18px;
+      border-radius: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .upgrade-card.highlight { border-color: rgba(245, 158, 11, 0.45); background: linear-gradient(135deg, rgba(15, 20, 35, 0.85), rgba(245, 158, 11, 0.08)); }
+    .upgrade-card-tag { font-size: 0.72rem; font-weight: 800; letter-spacing: 0.05em; text-transform: uppercase; }
+    .upgrade-card-title { font-size: 1rem; font-weight: 700; color: #FFFFFF; display: flex; align-items: center; gap: 8px; }
+    .upgrade-card-desc { font-size: 0.86rem; color: var(--text-muted); line-height: 1.6; }
+    .btn-upgrade-vip {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 14px 32px; border-radius: 12px; text-decoration: none;
+      background: linear-gradient(135deg, #FBBF24, #D97706); color: #0F172A;
+      font-weight: 800; font-size: 1.02rem; box-shadow: 0 8px 24px rgba(245, 158, 11, 0.4);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .btn-upgrade-vip:hover { transform: translateY(-2px); box-shadow: 0 12px 30px rgba(245, 158, 11, 0.55); }
+
     @media (max-width: 768px) {
       body { padding: 16px 16px 90px; }
       .action-bar { flex-wrap: wrap; gap: 10px; }
       .bar-buttons { width: 100%; justify-content: flex-end; }
+      .upgrade-banner { padding: 24px 16px; }
+      .upgrade-grid { grid-template-columns: 1fr; }
       .float-contact { bottom: 85px; right: 14px; }
       .float-btn { width: 50px; height: 50px; }
       .float-zalo svg { width: 30px; height: 30px; }
@@ -714,7 +762,7 @@
         <div class="doc-meta-item"><span>📖 Định dạng: E-Book Cầm Tay Chỉ Việc</span></div>
         <div class="doc-meta-item"><span>⏱️ Thời gian đọc: 8 phút</span></div>
         <div class="doc-meta-item"><span>🎯 Áp dụng: TikTok, Reels, TVC Cá Nhân</span></div>
-        <div class="doc-meta-item"><span>🛡️ Hỗ trợ kỹ thuật: 1-1 qua Zalo</span></div>
+        <div class="doc-meta-item"><span>🛡️ Hỗ trợ kỹ thuật qua Zalo</span></div>
       </div>
     </header>
 
@@ -834,9 +882,13 @@
           <div class="step-title">Bước 1: Mở dự án & Cài đặt tỉ lệ khung hình</div>
         </div>
         <p>
-          Truy cập <strong>https://labs.google/fx/tools/flow</strong> ➔ Bấm <strong>"+ Dự án mới"</strong>.<br>
+          Truy cập <strong>https://labs.google/fx/tools/flow</strong> và đăng nhập bằng tài khoản Google AI của bạn ➔ Bấm <strong>"+ Dự án mới"</strong>.<br>
           Nhìn xuống thanh đáy, bấm chọn tỉ lệ: <strong>9:16 (Khung Dọc)</strong> nếu đăng TikTok/Reels, hoặc <strong>16:9 (Khung Ngang)</strong> nếu đăng YouTube/Website.
         </p>
+        <div class="callout tip" style="margin-top:14px;margin-bottom:0;">
+          <div class="callout-title">🔑 Chưa có tài khoản Google Veo 3 để thực hành?</div>
+          <p style="margin-bottom:0;">Học viên đã mua cẩm nang có thể nhắn Zalo <a href="https://zalo.me/0347999726" target="_blank" rel="noopener" style="color:var(--cyan);font-weight:700;">0347.999.726</a> (kèm mã đơn hàng) để được hỗ trợ mua gói 1 tháng với giá hiện khoảng <strong>~150k/tháng</strong> (giá và tình trạng thay đổi theo thời điểm, nhắn Zalo xác nhận trước khi đặt).</p>
+        </div>
       </div>
 
       <!-- Step 2 -->
@@ -1095,7 +1147,7 @@
     <section id="ch-8">
       <div class="section-header">
         <h2>Chương 8: Cẩm Nang Khắc Phục 6 Lỗi Phổ Biến Khi Ghép Mặt</h2>
-        <span class="section-badge">CẨM NANG BẢO HÀNH</span>
+        <span class="section-badge">XỬ LÝ SỰ CỐ</span>
       </div>
 
       <div class="faq-block">
@@ -1140,6 +1192,40 @@
         </div>
       </div>
     </section>
+
+    <!-- UPSELL BANNER TO VIP 199K -->
+    <div class="upgrade-banner no-print">
+      <span class="upgrade-badge">👑 BỨT PHÁ LÊN GÓI MASTER VIP BĐS · 199.000đ</span>
+      <h3>Muốn Làm Trọn Bộ Video TVC 60 Giây 6 Cảnh Đồng Nhất Nhân Vật &amp; Dựng CapCut Hoàn Chỉnh?</h3>
+      <p>
+        Gói Ghép Mặt MC giúp bạn tạo từng clip 8–10 giây ghép mặt thật ấn tượng. Khi sẵn sàng sản xuất chuỗi video dài bán hàng chuyên nghiệp từ A–Z, nâng cấp ngay lên <strong>Gói Master VIP BĐS 199.000đ</strong>:
+      </p>
+      <div class="upgrade-grid">
+        <div class="upgrade-card">
+          <span class="upgrade-card-tag" style="color: var(--cyan);">TRỢ LÝ BIÊN KỊCH AI</span>
+          <div class="upgrade-card-title"><span>🤖</span> Gemini Viết Kịch Bản TVC 60s</div>
+          <div class="upgrade-card-desc">Chỉ cần điền tên dự án &amp; điểm mạnh ➔ Gemini tự bẻ thành 6 phân cảnh chi tiết kèm lời thoại bán hàng BĐS chuyên sâu.</div>
+        </div>
+        <div class="upgrade-card">
+          <span class="upgrade-card-tag" style="color: #10B981;">62 BƯỚC ẢNH CHỤP THẬT</span>
+          <div class="upgrade-card-title"><span>🎭</span> Đồng Nhất 1 Nhân Vật Mọi Cảnh</div>
+          <div class="upgrade-card-desc">Quy trình thực chiến giữ nguyên đúng khuôn mặt và trang phục MC từ cảnh du thuyền, đại lộ đến biệt thự &amp; CTA.</div>
+        </div>
+        <div class="upgrade-card">
+          <span class="upgrade-card-tag" style="color: #EC4899;">HẬU KỲ ĐÓNG GÓI</span>
+          <div class="upgrade-card-title"><span>🎬</span> Dựng CapCut Web 17 Bước</div>
+          <div class="upgrade-card-desc">Hướng dẫn ghép 6 cảnh + lồng giọng AI tiếng Việt + chèn hotline chốt sale xuất file 1080p mượt mà (kèm TVC mẫu).</div>
+        </div>
+        <div class="upgrade-card highlight">
+          <span class="upgrade-card-tag" style="color: #FBBF24;">ĐẶC QUYỀN VIP</span>
+          <div class="upgrade-card-title"><span>🛡️</span> Kèm 1-1 Zalo &amp; Hỗ Trợ 150K</div>
+          <div class="upgrade-card-desc">Được hỗ trợ trực tiếp 1-1 đến khi xuất xong video hoàn chỉnh và ưu tiên hỗ trợ mua tài khoản Google AI ~150k/tháng.</div>
+        </div>
+      </div>
+      <a href="index.html#pro" class="btn-upgrade-vip">
+        Nâng Cấp Gói Master VIP 199.000đ Ngay →
+      </a>
+    </div>
 
     <!-- Support Section -->
     <div class="support-card">

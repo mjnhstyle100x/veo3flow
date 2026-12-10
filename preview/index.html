@@ -453,14 +453,14 @@
     .ribbon { position: absolute; top: -13px; left: 50%; transform: translateX(-50%); padding: 5px 14px; border-radius: var(--pill); background: linear-gradient(135deg, #7DD3FC, #0284C7); color: #0B1221; font-size: 0.72rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; white-space: nowrap; box-shadow: 0 6px 16px -4px rgba(56, 189, 248, 0.45); }
     .plan-name { font-size: 1.22rem; font-weight: 800; letter-spacing: 0.03em; text-transform: uppercase; margin-bottom: 6px; color: #FFFFFF; }
     .plan-for { color: #CBD5E1; font-size: 0.88rem; min-height: 44px; line-height: 1.5; }
-    .plan-price { display: flex; align-items: baseline; gap: 10px; margin: 18px 0 6px; min-height: 48px; flex-wrap: wrap; }
+    .plan-price { display: flex; align-items: baseline; gap: 10px; margin: 16px 0 6px; min-height: 46px; flex-wrap: wrap; }
     .plan-price strong { font-size: 2.45rem; font-weight: 800; letter-spacing: -0.03em; color: #FFFFFF; }
     .plan-price s { color: #94A3B8; font-size: 0.98rem; }
-    .plan-save { display: inline-block; font-size: 0.75rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #0F172A; background: #FCD34D; padding: 2px 8px; border-radius: 6px; }
+    .plan-save { display: inline-block; font-size: 0.74rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #A7F3D0; background: rgba(16, 185, 129, 0.16); border: 1px solid rgba(52, 211, 153, 0.35); padding: 2px 8px; border-radius: 6px; }
     .plan.featured .plan-save { background: rgba(56, 189, 248, 0.2); border: 1px solid rgba(125, 211, 252, 0.45); color: #BAE6FD; }
-    .plan-note { color: #94A3B8; font-size: 0.82rem; margin-bottom: 18px; line-height: 1.45; min-height: 24px; display: flex; align-items: center; }
-    .plan ul { list-style: none; display: flex; flex-direction: column; gap: 12px; margin-bottom: 24px; padding-top: 18px; border-top: 1px solid rgba(255, 255, 255, 0.11); flex: 1; }
-    .plan li { display: flex; align-items: flex-start; gap: 10px; font-size: 0.91rem; color: #E2E8F0; line-height: 1.48; min-height: 42px; }
+    .plan-note { color: #94A3B8; font-size: 0.82rem; margin-bottom: 16px; line-height: 1.45; min-height: 24px; display: flex; align-items: center; }
+    .plan ul { list-style: none; display: flex; flex-direction: column; gap: 11px; margin-bottom: 24px; padding-top: 16px; border-top: 1px solid rgba(255, 255, 255, 0.11); flex: 1; }
+    .plan li { display: flex; align-items: flex-start; gap: 10px; font-size: 0.9rem; color: #E2E8F0; line-height: 1.48; }
     .plan li svg { width: 18px; height: 18px; color: #34D399; flex-shrink: 0; margin-top: 2px; }
     .plan.featured li svg { color: #38BDF8; }
     .plan li.off { color: #94A3B8; }
@@ -1267,22 +1267,20 @@
           <!-- Starter -->
           <article class="card plan reveal">
             <h3 class="plan-name">GÓI KHỞI ĐẦU</h3>
-            <p class="plan-for">Dành cho người mới muốn làm quen Google Flow nhanh gọn, nắm vững cấu trúc viết prompt BĐS chuẩn.</p>
+            <p class="plan-for">Cho người mới muốn làm quen Google Flow và tự viết prompt BĐS chuẩn.</p>
             <div class="plan-price">
               <strong data-price="starter">19.000đ</strong>
               <s data-price-old="starter">49.000đ</s>
               <span class="plan-save">-30.000đ</span>
             </div>
-            <p class="plan-note">Học nhanh trong 15 phút, xem lại trọn đời</p>
+            <p class="plan-note">Học nhanh 15 phút · Xem lại trọn đời</p>
             <ul>
-              <li><svg><use href="#i-check"/></svg> <span><b>Quy trình 6 bước Google Flow chuẩn điện ảnh</b> (Ảnh chụp thật cầm tay chỉ việc)</span></li>
-              <li><svg><use href="#i-check"/></svg> <span><b>Cẩm nang cài đặt khung hình:</b> 9:16 (TikTok/Reels) & 16:9 (YouTube/Tivi)</span></li>
-              <li><svg><use href="#i-check"/></svg> <span><b>Công thức "Bánh Mì Kẹp 3 Tầng"</b> tự viết prompt BĐS không cần tiếng Anh</span></li>
-              <li><svg><use href="#i-check"/></svg> <span><b>03 Prompt mẫu BĐS thực hành ngay:</b> Cổng chào đại dự án, Đất nền phân lô, Tour căn hộ</span></li>
-              <li><svg><use href="#i-check"/></svg> <span><b>Đặc quyền hỗ trợ tài khoản:</b> Hỗ trợ mua gói 1 tháng, giá hiện khoảng 150k (giá gốc Google ~500k)</span></li>
-              <li><svg><use href="#i-check"/></svg> <span><b>Cập nhật tài liệu mới</b> miễn phí trọn đời</span></li>
-              <li class="off"><svg><use href="#i-x"/></svg> <span>Chưa bao gồm kỹ thuật ghép mặt chính chủ vào video AI</span></li>
-              <li class="off"><svg><use href="#i-x"/></svg> <span>Chưa bao gồm kịch bản TVC 60s & quy trình dựng CapCut</span></li>
+              <li><svg><use href="#i-check"/></svg> <span><b>Quy trình 6 bước Google Flow</b> (ảnh chụp thật từng bước)</span></li>
+              <li><svg><use href="#i-check"/></svg> <span><b>Cài đặt chuẩn khung hình 9:16 &amp; 16:9</b> (TikTok, Reels, YouTube)</span></li>
+              <li><svg><use href="#i-check"/></svg> <span><b>Công thức viết prompt BĐS</b> không cần tiếng Anh</span></li>
+              <li><svg><use href="#i-check"/></svg> <span><b>03 prompt mẫu thực hành</b> (Dự án, Đất nền, Căn hộ)</span></li>
+              <li><svg><use href="#i-check"/></svg> <span><b>Hỗ trợ mua tài khoản Google AI</b> (giá hiện ~150k/tháng)</span></li>
+              <li class="off"><svg><use href="#i-x"/></svg> <span>Chưa gồm ghép mặt MC & dựng TVC 60s</span></li>
             </ul>
             <button class="btn btn-ghost btn-block" id="buy-starter" data-open="starter">CHỌN GÓI KHỞI ĐẦU</button>
           </article>
@@ -1291,22 +1289,20 @@
           <article class="card plan featured reveal">
             <span class="ribbon">ĐƯỢC CHỌN NHIỀU NHẤT</span>
             <h3 class="plan-name">GÓI GHÉP MẶT MC</h3>
-            <p class="plan-for">Dành cho Môi giới muốn đưa chính khuôn mặt mình làm MC review dự án mà không ngại ống kính.</p>
+            <p class="plan-for">Đưa chính khuôn mặt bạn làm MC review dự án mà không ngại ống kính.</p>
             <div class="plan-price">
               <strong data-price="combo">69.000đ</strong>
               <s data-price-old="combo">129.000đ</s>
               <span class="plan-save" data-save="combo">-60.000đ</span>
             </div>
-            <p class="plan-note" style="color:#7DD3FC;font-weight:600">Sở hữu trọn đời · Học xong tạo ngay clip MC mặt thật</p>
+            <p class="plan-note" style="color:#7DD3FC;font-weight:600">Sở hữu trọn đời · Tạo ngay clip MC mặt thật</p>
             <ul>
-              <li><svg><use href="#i-check"/></svg> <span><b>Toàn bộ quyền lợi Gói Khởi Đầu:</b> Quy trình 6 bước + công thức Bánh Mì Kẹp + 03 prompt mẫu</span></li>
-              <li><svg><use href="#i-check"/></svg> <span><b>Kỹ thuật Ghép Mặt Chính Bạn Vào Video AI:</b> Quy trình Image-to-Video từ ảnh chân dung thật</span></li>
-              <li><svg><use href="#i-check"/></svg> <span><b>Bộ "Câu Thần Chú Khóa Mặt" chuẩn xác:</b> Hạn chế tối đa tình trạng AI làm méo hay biến dạng khuôn mặt</span></li>
-              <li><svg><use href="#i-check"/></svg> <span><b>06 Prompt mẫu ghép mặt thực chiến:</b> Review dự án, dẫn tour căn hộ, giới thiệu đất nền, biệt thự</span></li>
-              <li><svg><use href="#i-check"/></svg> <span><b>Hướng dẫn xuất video sạch 1080p</b> không dính logo hay hình mờ</span></li>
-              <li><svg><use href="#i-check"/></svg> <span><b>Đặc quyền hỗ trợ tài khoản:</b> Hỗ trợ mua gói 1 tháng, giá hiện khoảng 150k (so với Google ~500k)</span></li>
-              <li class="off"><svg><use href="#i-x"/></svg> <span>Chưa bao gồm chuỗi kịch bản TVC 60s (6 phân cảnh liền mạch)</span></li>
-              <li class="off"><svg><use href="#i-x"/></svg> <span>Chưa bao gồm quy trình dựng CapCut Web & lồng Voice AI</span></li>
+              <li><svg><use href="#i-check"/></svg> <span><b>Toàn bộ quyền lợi Gói Khởi Đầu</b></span></li>
+              <li><svg><use href="#i-check"/></svg> <span><b>Kỹ thuật ghép mặt chính chủ</b> từ ảnh thật vào video</span></li>
+              <li><svg><use href="#i-check"/></svg> <span><b>Câu lệnh khóa mặt</b> chống méo, hạn chế lệch mặt</span></li>
+              <li><svg><use href="#i-check"/></svg> <span><b>06 prompt mẫu MC BĐS</b> & xuất video sạch 1080p</span></li>
+              <li><svg><use href="#i-check"/></svg> <span><b>Hỗ trợ mua tài khoản Google AI</b> (giá hiện ~150k/tháng)</span></li>
+              <li class="off"><svg><use href="#i-x"/></svg> <span>Chưa gồm kịch bản TVC 60s & dựng CapCut</span></li>
             </ul>
             <button class="btn btn-primary btn-block" id="buy-combo" data-open="combo">CHỌN GÓI GHÉP MẶT MC</button>
           </article>
@@ -1315,22 +1311,20 @@
           <article class="card plan vip-gold reveal">
             <span class="ribbon">MASTER BĐS TRỌN BỘ</span>
             <h3 class="plan-name">GÓI MASTER VIP BĐS</h3>
-            <p class="plan-for">Trọn bộ quy trình A-Z giúp Môi giới tự sản xuất TVC dự án 60 giây, xây kênh và chốt khách VIP.</p>
+            <p class="plan-for">Quy trình A–Z tự làm TVC dự án 60 giây, xây kênh và chốt khách VIP.</p>
             <div class="plan-price">
               <strong data-price="pro">199.000đ</strong>
               <s data-price-old="pro">399.000đ</s>
               <span class="plan-save" data-save="pro">-200.000đ</span>
             </div>
-            <p class="plan-note" style="color:#FCD34D;font-weight:600">Trọn bộ 62 bước thực chiến + Dựng CapCut + Kèm 1-1 Zalo</p>
+            <p class="plan-note" style="color:#FCD34D;font-weight:600">Trọn bộ 62 bước + Dựng CapCut + Kèm 1-1</p>
             <ul>
-              <li><svg><use href="#i-check"/></svg> <span><b>Toàn bộ quyền lợi Gói Khởi Đầu & Gói Ghép Mặt MC</b> (Cập nhật miễn phí trọn đời)</span></li>
-              <li><svg><use href="#i-check"/></svg> <span><b>Trợ Lý Gemini Biên Kịch TVC BĐS 60 Giây:</b> Tạo chuỗi 6 phân cảnh liền mạch chỉ sau vài giây</span></li>
-              <li><svg><use href="#i-check"/></svg> <span><b>3 Nguyên Tắc Giữ Đồng Nhất Nhân Vật:</b> Khóa DNA trang phục vest & nối khung hình không bị đổi mặt</span></li>
-              <li><svg><use href="#i-check"/></svg> <span><b>Hướng Dẫn 62 Bước Trực Quan A-Z:</b> Ảnh chụp màn hình thật 100% có khoanh vùng & mũi tên từng cú click</span></li>
-              <li><svg><use href="#i-check"/></svg> <span><b>Quy Trình Dựng CapCut Web 17 Bước:</b> Nối 6 phân cảnh, lồng giọng đọc AI tiếng Việt, xuất 1080p (kèm TVC mẫu 60s)</span></li>
-              <li><svg><use href="#i-check"/></svg> <span><b>Cẩm Nang Xử Lý Sự Cố & Tiết Kiệm Credit:</b> Chống lệch màu áo, tránh hỏng mặt để không tốn lượt tạo lại</span></li>
-              <li><svg><use href="#i-check"/></svg> <span><b>Hỗ trợ mua gói Google AI, giá hiện khoảng 150k/tháng</b> (so với ~500k/tháng mua trực tiếp)</span></li>
-              <li><svg><use href="#i-check"/></svg> <span><b>Hỗ trợ kỹ thuật 1-1 qua Zalo 0347.999.726</b> cho đến khi bạn tự xuất được video hoàn chỉnh</span></li>
+              <li><svg><use href="#i-check"/></svg> <span><b>Toàn bộ Gói Khởi Đầu & Gói Ghép Mặt MC</b></span></li>
+              <li><svg><use href="#i-check"/></svg> <span><b>Trợ lý Gemini viết kịch bản TVC 60s</b> (6 cảnh liền mạch)</span></li>
+              <li><svg><use href="#i-check"/></svg> <span><b>Hướng dẫn 62 bước ảnh thật</b> & khóa đồng nhất nhân vật</span></li>
+              <li><svg><use href="#i-check"/></svg> <span><b>Dựng CapCut Web 17 bước</b> + lồng giọng AI (kèm TVC mẫu)</span></li>
+              <li><svg><use href="#i-check"/></svg> <span><b>Hỗ trợ mua tài khoản Google AI</b> (giá hiện ~150k/tháng)</span></li>
+              <li><svg><use href="#i-check"/></svg> <span><b>Hỗ trợ 1-1 qua Zalo</b> đến khi tự xuất xong video</span></li>
             </ul>
             <button class="btn btn-cta btn-block shine" id="buy-pro" data-open="pro">CHỌN GÓI MASTER VIP — <span data-price="pro">199.000đ</span></button>
           </article>
